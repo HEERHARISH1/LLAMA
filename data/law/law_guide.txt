@@ -1,0 +1,155 @@
+LEGAL RIGHTS AND LAW GUIDE
+===========================
+
+TENANT RIGHTS
+--------------
+Tenants (renters) have legal protections in most jurisdictions.
+
+Basic Tenant Rights:
+1. Right to a habitable dwelling: Landlords must maintain safe, livable conditions (heat, water, no pests).
+2. Right to privacy: Landlords must give advance notice (typically 24-48 hours) before entering.
+3. Protection from illegal eviction: Eviction requires proper legal process and written notice.
+4. Security deposit rights: Landlords must return security deposits within a set timeframe (usually 14-30 days) after lease ends.
+5. Non-discrimination: Protected under Fair Housing Act from discrimination based on race, color, national origin, religion, sex, familial status, or disability.
+
+Tenant Obligations:
+- Pay rent on time
+- Keep the property reasonably clean
+- Not damage the property beyond normal wear and tear
+- Follow lease terms
+- Give proper notice before moving out
+
+Lease Agreement:
+A legally binding contract between landlord and tenant. Key elements:
+- Rental amount and due date
+- Lease duration (month-to-month or fixed term)
+- Rules about pets, guests, subletting
+- Maintenance responsibilities
+
+EMPLOYMENT LAW
+---------------
+Workers have fundamental rights under employment law.
+
+Minimum Wage:
+- Federal minimum wage (USA): $7.25/hour (states may set higher minimums)
+- Overtime: Non-exempt employees earn 1.5x their regular rate for hours over 40/week (FLSA)
+
+Discrimination Protection (USA):
+- Title VII of the Civil Rights Act: Prohibits discrimination based on race, color, religion, sex, national origin
+- ADA: Protects people with disabilities from employment discrimination
+- ADEA: Protects workers 40+ from age discrimination
+- Equal Pay Act: Requires equal pay for equal work regardless of gender
+
+Wrongful Termination:
+- Employees cannot be fired for discriminatory reasons
+- Cannot be fired for whistleblowing (reporting illegal activity)
+- Cannot be fired for exercising legal rights (taking FMLA leave, filing workers' comp)
+- At-will employment states: employer can fire for any legal reason without cause
+
+Workplace Safety:
+- OSHA (Occupational Safety and Health Administration) enforces workplace safety standards
+- Employees have the right to report unsafe conditions without retaliation
+- Employers must provide a safe working environment
+
+CONTRACT LAW
+-------------
+A contract is a legally binding agreement between two or more parties.
+
+Elements of a Valid Contract:
+1. Offer: One party proposes specific terms
+2. Acceptance: The other party agrees to the terms as stated
+3. Consideration: Something of value exchanged by both parties (money, services, goods)
+4. Capacity: Both parties must be of legal age and sound mind
+5. Legality: The contract's purpose must be legal
+
+Breach of Contract:
+- Material breach: significant failure to perform, gives other party right to sue
+- Minor breach: small failure that doesn't void the whole contract
+- Remedies: monetary damages, specific performance, contract rescission
+
+Types of Contracts:
+- Express contract: terms stated explicitly (verbal or written)
+- Implied contract: terms inferred from actions/conduct
+- Written contracts are generally more enforceable
+
+CONSUMER RIGHTS
+----------------
+Consumers are protected by various laws.
+
+Key Consumer Protections (USA):
+- FTC Act: Prohibits unfair or deceptive business practices
+- Consumer Financial Protection Bureau (CFPB): Oversees financial products and services
+- Truth in Lending Act: Requires clear disclosure of loan terms
+- Fair Debt Collection Practices Act: Limits how debt collectors can contact debtors
+
+Right to Refund/Return:
+- Depends on store policy (no federal law mandating returns)
+- Some states have implied warranty laws
+- Credit card chargebacks available for fraud or undelivered goods
+
+Warranty Types:
+- Express warranty: explicit promise from seller
+- Implied warranty of merchantability: product works for its ordinary purpose
+- Lemon laws: protect buyers of defective vehicles
+
+PRIVACY LAW
+------------
+Privacy rights govern how personal information is collected and used.
+
+Key Laws:
+- GDPR (EU): Strict data protection rules; right to access, correct, and delete personal data
+- CCPA (California): California residents can opt out of data sale, request data deletion
+- HIPAA: Protects health information shared with healthcare providers
+
+Digital Privacy:
+- Websites must disclose data collection (cookie consent)
+- You can request what data companies hold about you
+- Data breaches must be reported to affected individuals
+
+CRIMINAL LAW BASICS
+--------------------
+Criminal law addresses offenses against society.
+
+Types of Crimes:
+- Felonies: serious crimes (murder, robbery, rape) - prison sentences over 1 year
+- Misdemeanors: less serious (petty theft, simple assault) - up to 1 year in jail
+- Infractions: minor violations (speeding) - fines
+
+Constitutional Rights (USA - Criminal Proceedings):
+- 4th Amendment: Protection against unreasonable searches and seizures
+- 5th Amendment: Right to remain silent; protection against self-incrimination
+- 6th Amendment: Right to a speedy trial, to confront witnesses, to have a lawyer
+- 8th Amendment: Protection against excessive bail and cruel/unusual punishment
+
+Miranda Rights:
+Upon arrest, you must be informed:
+- You have the right to remain silent
+- Anything you say can be used against you in court
+- You have the right to an attorney
+- If you cannot afford an attorney, one will be appointed for you
+
+INTELLECTUAL PROPERTY
+----------------------
+Intellectual property protects creations of the mind.
+
+Copyright:
+- Automatically granted to creators of original works (books, music, software, art)
+- Duration: life of author + 70 years (USA)
+- Protects against copying, distribution, display without permission
+
+Patent:
+- Protects inventions and processes
+- Must be applied for; granted by patent office
+- Duration: 20 years from filing date
+
+Trademark:
+- Protects brand names, logos, slogans
+- Must be registered (though some common law rights exist)
+- Can be renewed indefinitely as long as it's being used
+
+Fair Use (Copyright):
+Limited use of copyrighted material without permission is allowed for:
+- Commentary and criticism
+- Parody
+- News reporting
+- Education and research

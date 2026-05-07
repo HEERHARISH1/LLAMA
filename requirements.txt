@@ -1,0 +1,41 @@
+# Core LangGraph / LangChain
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langchain-ollama>=0.2.0
+
+# Ollama (local LLM runner)
+ollama>=0.3.0
+
+# Vector Store
+chromadb>=0.5.0
+
+# Embeddings
+sentence-transformers>=3.0.0
+
+# Document Loading
+pypdf>=4.0.0
+docx2txt>=0.8
+
+# Math Engine
+sympy>=1.12
+
+# Search
+duckduckgo-search>=6.0.0
+
+# API Backend
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+
+# Frontend
+streamlit>=1.36.0
+
+# HTTP client (used by Streamlit to call FastAPI)
+requests>=2.32.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Type support
+pydantic>=2.7.0
